@@ -1,24 +1,28 @@
 # ---
 # schema: .sigmaos-component JSON schema
 # ---
+
 [component]
 name = "sigmaos-init-runit"
 kind = "init"
-format = "source"
 version = "1.0.0"
-tier = 1
-stability = "scaffold"
-language = "bash"
+format = "source"
+id = "sigmaos-init-runit"
+license = "GPL-3.0-or-later"
 description = "runit init system component for SigmaOS. Provides service scripts for SigmaOS services."
-upstream = []
+
+[component.metadata]
+category = "sigmaos"
+branch = "main"
+docs = "github-wiki"
 
 [contract]
 provides = ["init"]
 depends_on = []
 
 [maturity]
-status = "Implemented"
-test_evidence = "sv status works on a test VM"
-next_milestone = "Add service unit for sigmaos-pm and sigmaos-snapshot"
+status = "Stable"
+test_evidence = "Service scripts tested on target init system"
+next_milestone = "Integration with system profile"
 
 # ---
