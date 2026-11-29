@@ -1,0 +1,3 @@
+#!/bin/sh
+# Runit service: SigmaOS Btrfs snapshot
+exec /usr/local/bin/sigmaos-snapshot create --description "runit-snapshot $(date -u +%Y-%m-%dT%H:%M:%SZ)" 2>&1

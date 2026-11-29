@@ -1,0 +1,3 @@
+#!/bin/sh
+# Runit service: SigmaOS profile management
+exec /usr/local/bin/sigmaos-profile-load --auto 2>&1
