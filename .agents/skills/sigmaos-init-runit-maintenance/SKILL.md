@@ -1,6 +1,6 @@
 ---
 name: sigmaos-init-runit-maintenance
-description: Maintain SigmaOS-init-runit (sigmaos): runit init system component for SigmaOS. Provides service scripts for SigmaOS services.
+description: "Maintain SigmaOS-init-runit (sigmaos): runit init system component for SigmaOS. Provides service scripts for SigmaOS services."
 ---
 
 # SigmaOS-init-runit Maintenance & Parity Skill
