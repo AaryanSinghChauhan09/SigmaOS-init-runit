@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-init-runit
 - **Description:** runit init system component for SigmaOS. Provides service scripts for SigmaOS services.
-- **Implementation:** Rust crate — 1 source file(s), ~109 LOC + shell tool(s): `sigmaos-snapshot`, `sigmaos-profile`
+- **Implementation:** Rust — 2 source file(s), ~158 LOC + 1 shell script(s), ~76 LOC + shell tool(s): `sigmaos-snapshot`, `sigmaos-profile`
 - **Language:** rust · **Maturity:** Stable
 - **Tests:** `tests/` present · **CI workflows:** 1
 - **Last commit:** docs: add cargo gate for Rust crate alongside shell tool (2026-12-21)
