@@ -15,6 +15,11 @@ runit --version
 # Validate service files
 sv status /etc/sv/*
 svscanctl -t /etc/service
+# Rust crate (src/ + Cargo.toml) — real implementation alongside the shell tool
+cargo build
+cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
 ```
 
 ## Rules
