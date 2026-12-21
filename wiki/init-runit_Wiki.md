@@ -1,6 +1,6 @@
 # SigmaOS-init-runit Component Wiki
 
-runit init system component for SigmaOS. Provides service scripts for SigmaOS services.
+runit init system component for SigmaOS. Provides service scripts for SigmaOS services
 
 ## Overview
 
