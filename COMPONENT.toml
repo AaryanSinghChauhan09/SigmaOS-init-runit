@@ -3,7 +3,7 @@
 # ---
 
 [component]
-name = "sigmaos-init-runit"
+name = "SigmaOS-init-runit"
 kind = "init"
 version = "0.1.0"
 format = "source"
