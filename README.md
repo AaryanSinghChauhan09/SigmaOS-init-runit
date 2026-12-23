@@ -22,6 +22,12 @@ Provides runit-based service management for SigmaOS system components. The insta
 
 Selected during installation via the TUI. Services are managed through the native runit interface.
 
+## What's next
+
+- Declared next milestone: Integration with system profile
+- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
 ## See Also
 
 - [SigmaOS-system-profile](https://github.com/AaryanSinghChauhan09/SigmaOS-system-profile) — Declarative configuration
